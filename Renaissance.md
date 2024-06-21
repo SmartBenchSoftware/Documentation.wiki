@@ -1,9 +1,7 @@
 # Assembly
 ### Assembly Export
 
-The Assembly Export Tool will create a zip file containing all selected component items
-The resulting zip archive will be uploaded to the default workspace in this document
-For each component, this tool is able to do the following exports:
+The Assembly Export Tool will create a zip file containing all selected component items. The resulting zip archive will be uploaded to the default workspace in this document. For each component, this tool is able to do the following exports:
 
 1. Export the 3d geometry for assembly and part files (ex, STEP or PARASOLID types)
 2. Search the component document for drawings that reference the component and export the drawing
