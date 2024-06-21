@@ -1,1 +1,1 @@
-# Documentation for SmartBenchSoftware Products.
+# Documentation for SmartBenchSoftware Products
