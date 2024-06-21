@@ -1,5 +1,5 @@
 # Assembly
-## Assembly Export
+### Assembly Export
 
 The Assembly Export Tool will create a zip file containing all selected component items
 The resulting zip archive will be uploaded to the default workspace in this document
@@ -11,7 +11,7 @@ For each component, this tool is able to do the following exports:
 
 It is important to note that including sheet metal or drawings in the export will greatly impact the speed of the export. The best way to mitigate this issue is to have well organized documents. One part per document will reduce the time Renaissance spends looking for drawings.
 
-## Links
-## Share
+### Links
+### Share
 
 # Part
