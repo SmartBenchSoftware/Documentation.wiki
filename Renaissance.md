@@ -1,3 +1,6 @@
+
+![4cc8ae87-7580-424d-a132-f5f192e3b2b3](https://github.com/SmartBenchSoftware/Documentation/assets/88866297/97bd0a06-fed1-44ba-ad6b-c5de903348af)
+
 # About
 ###
 # Assembly
