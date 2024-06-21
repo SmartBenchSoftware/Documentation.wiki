@@ -1,4 +1,6 @@
+
 # Assembly
+***
 ### Assembly Export
 
 The Assembly Export Tool will create a zip file containing all selected component items. The resulting zip archive will be uploaded to the default workspace in this document. For each component, this tool is able to do the following exports:
@@ -9,7 +11,21 @@ The Assembly Export Tool will create a zip file containing all selected componen
 
 It is important to note that including sheet metal or drawings in the export will greatly impact the speed of the export. The best way to mitigate this issue is to have well organized documents. One part per document will reduce the time Renaissance spends looking for drawings.
 
+***
 ### Links
+
+Assembly links will generate a CSV of all items in the BOM, including links to each one.
+
+File is delivered via forced download.
+
+***
 ### Share
 
+The Assembly Share Tool will allow the user to share component documents for this assembly.
+
+Select at least one document from the list below, and provide at least one email to share with.
+
+It is possible for the share action to fail if the combination of options is not supported, or if an invalid email is added.
+
+***
 # Part
