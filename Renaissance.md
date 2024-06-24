@@ -39,3 +39,10 @@ It is possible for the share action to fail if the combination of options is not
 The Configured Part Studio export tool allows the user to export all configurations of a part.
 
 Select at least one file type from the list, along with at least one configuration option from each configuration table. The resulting zip archive will be uploaded to the current workspace. Configurations that produce invalid geometry may be omitted from the export.
+
+***
+### Export Variable values
+
+The Configuration Value tool allows the export of configuration and variable values in this part studio for each possible configuration
+
+By including the Onshape standard feature "Variable" in this part studio, this tool will record both assigned and measured values for each selected configuration. The resulting values will be uploaded to this document in a CSV file.
