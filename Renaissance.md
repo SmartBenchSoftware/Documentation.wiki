@@ -33,3 +33,9 @@ It is possible for the share action to fail if the combination of options is not
 
 ***
 # Part
+***
+### Configured Part Studio Export
+
+The Configured Part Studio export tool allows the user to export all configurations of a part.
+
+Select at least one file type from the list, along with at least one configuration option from each configuration table. The resulting zip archive will be uploaded to the current workspace. Configurations that produce invalid geometry may be omitted from the export.
