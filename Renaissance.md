@@ -46,3 +46,9 @@ Select at least one file type from the list, along with at least one configurati
 The Configuration Value tool allows the export of configuration and variable values in this part studio for each possible configuration
 
 By including the Onshape standard feature "Variable" in this part studio, this tool will record both assigned and measured values for each selected configuration. The resulting values will be uploaded to this document in a CSV file.
+
+***
+### Release Configured Items
+The Release configured items tool adds all configurations of a part/studio/assembly to an existing release.
+
+Currently limited to parts with named configurations.
