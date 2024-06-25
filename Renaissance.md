@@ -54,7 +54,7 @@ The Release configured items tool adds all configurations of a part/studio/assem
 Currently limited to parts with named configurations.
 
 ***
-### Release Configured Items
+### Release Export
 The Release Export Tool will create a zip file containing all selected released items.
 
 Start by selecting at least one part from any revision.
