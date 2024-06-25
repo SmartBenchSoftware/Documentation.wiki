@@ -62,3 +62,13 @@ Start by selecting at least one part from any revision.
 If any 3D files (such as parts or part studios) are included, you must select at least one File Type.
 
 After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
+
+***
+# Part
+***
+### Configured Drawings
+The Configured Drawing tool allows the user to generate configured variations of the current drawing.
+
+For each configuration selected, a duplicate drawing tab will be created, and each reference in the drawing will be updated with the new configuration. Only the configuration references will be updated, the drawing views may need to be moved, and drawing metadata updated.
+
+It is important to note that this will only work on drawings containing a single part studio reference.
