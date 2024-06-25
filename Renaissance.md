@@ -64,7 +64,7 @@ If any 3D files (such as parts or part studios) are included, you must select at
 After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
 
 ***
-# Drawings
+# Drawing
 ***
 ### Configured Drawings
 The Configured Drawing tool allows the user to generate configured variations of the current drawing.
