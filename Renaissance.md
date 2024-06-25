@@ -52,3 +52,13 @@ By including the Onshape standard feature "Variable" in this part studio, this t
 The Release configured items tool adds all configurations of a part/studio/assembly to an existing release.
 
 Currently limited to parts with named configurations.
+
+***
+### Release Configured Items
+The Release Export Tool will create a zip file containing all selected released items.
+
+Start by selecting at least one part from any revision.
+
+If any 3D files (such as parts or part studios) are included, you must select at least one File Type.
+
+After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
