@@ -2,6 +2,12 @@
 ![4cc8ae87-7580-424d-a132-f5f192e3b2b3](https://github.com/SmartBenchSoftware/Documentation/assets/88866297/97bd0a06-fed1-44ba-ad6b-c5de903348af)
 
 # About
+
+Renaissance is a collection of automation tools for Onshape.
+Save time and reduce errors with automation made easy.
+
+[Try for free for 30 days.](https://appstore.onshape.com/apps/Utilities/NDYJQNNF4DWNBG4O6QLFTN4UIPRDQ2B7ABZSFXQ=/description)
+
 ###
 # Assembly
 ***
@@ -61,34 +67,94 @@ Please note that with Onshape email notifications that sharing a large number of
 ***
 # Part
 ***
-### Configured Part Studio Export
+### Bulk Config Export
 
-The Configured Part Studio export tool allows the user to export all configurations of a part.
+Exporting all configurations of a part can be difficult for huge numbers of configurations.
+This tool makes the process quick and easy by generating all possible combinations for you.
 
-Select at least one file type from the list, along with at least one configuration option from each configuration table. The resulting zip archive will be uploaded to the current workspace. Configurations that produce invalid geometry may be omitted from the export.
+Start by opening a part studio containing configurations.
+
+Select which file formats to export.
+Renaissance currently supports:
+* Parasolid
+* STEP
+* IGES
+
+Next, select either the whole Part Studio, or a list of individual parts to export.
+Exporting the whole part studio and selecting all parts are not the same.
+Whole part studio will export the entire part studio as a single file, whereas selecting individual parts will export each part as their own file.
+
+Next, Select which configuration options to include.
+All rows from each table are selected by default.
+For configuration variables, such as checkboxes, lengths, and angles, and specific value needs to be chosen.
+For ranges of configuration values, Renaissance currently requires those to be made as a table.
+Configurations that produce invalid geometry may be omitted from the export.
+
+Renaissance will generate every possible combination of the configuration options.
+Please note that this can result in a very large final export.
+
+Clicking "Start Export" will begin this process. The user may close Renaissance while the process is working.
+Exporting may take a few minutes upwards of a few hours depending on the number of files exported.
+By default the resulting zip file will be uploaded to the current document default workspace.
+The user may also selected to have the file download link emailed to them.
+
+Filenames are generated via the user's settings.
+To change the exported filenames, please go to the Setting tab in Renaissance to create a different schema, or to select Onshape Export rules.
 
 ***
-### Export Variable values
+### Configuration Value Export
 
-The Configuration Value tool allows the export of configuration and variable values in this part studio for each possible configuration
+The Onshape Variable feature has the option to measure values.
+This tool provides the ability to export a CSV table containing the values of these variables across a range of configurations.
 
-By including the Onshape standard feature "Variable" in this part studio, this tool will record both assigned and measured values for each selected configuration. The resulting values will be uploaded to this document in a CSV file.
+Start by selecting an export unit for length units.
+
+Next, Select which configuration options to include.
+All rows from each table are selected by default.
+For configuration variables, such as checkboxes, lengths, and angles, and specific value needs to be chosen.
+For ranges of configuration values, Renaissance currently requires those to be made as a table.
+Configurations that produce invalid geometry may be omitted from the export.
+
+Clicking "Start Export" will begin this process. The user may close Renaissance while the process is working.
+Exporting may take a few minutes upwards of a few hours depending on the number of files exported.
+By default the resulting CSV file will be uploaded to the current document default workspace.
+The user may also selected to have the file download link emailed to them.
 
 ***
 ### Release Configured Items
-The Release configured items tool adds all configurations of a part/studio/assembly to an existing release.
+Please note that this tool is currently in Beta as a manual step is required by the user to find the release draft ID.
 
-Currently limited to parts with named configurations.
+This tool will add all configurations of a part to a release draft.
+
+Start by creating a release draft.
+Next, find the release draft by following these steps:
+1. Open the release draft.
+2. Click "View Audit Log" in the top right of the release draft.
+3. A new tab containing a JSON file will open
+4. Look for the line of text containing "objectId"
+5. copy the value of the field after ObjectID
+6. Paste into Renaissance
+
+Next, select all of the parts to add to the release.
+Currently, All of the possible combinations of configurations will be added.
+Only named configurations (configuration tables) are supported.
+
+Click "Add Items to Release Draft".
+
+Please note that this process may take a few minutes.
+Adding a very large number of items to a draft may cause performance issues in Onshape.
 
 ***
 ### Release Export
-The Release Export Tool will create a zip file containing all selected released items.
 
-Start by selecting at least one part from any revision.
+The Release Export tool allows for easy exporting of parts, assemblies, and drawings across multiple releases.
+
+Start by selecting at least one item from any revision.
 
 If any 3D files (such as parts or part studios) are included, you must select at least one File Type.
 
 After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
+If the "Export via email" option is selected, the zip file download link will be emailed to the current user.
 
 ***
 ### Find and Replace
@@ -120,6 +186,8 @@ The process may take a few minutes depending on the number of parts, features, t
 ### Configured Drawings
 The Configured Drawing tool allows the user to generate configured variations of the current drawing.
 
-For each configuration selected, a duplicate drawing tab will be created, and each reference in the drawing will be updated with the new configuration. Only the configuration references will be updated, the drawing views may need to be moved, and drawing metadata updated.
+Start by creating a drawing containing view of a single configured part.
+
+Next, select a combination of configurations to generate. Renaissance will generate every combination of selected configuration options. For each configuration selected, a duplicate drawing tab will be created, and each reference in the drawing will be updated with the new configuration. Only the configuration references will be updated, the drawing views may need to be moved, and drawing metadata updated. The process is equivalent to doing a right-click "update configuration" on each view in the drawing.
 
 It is important to note that this will only work on drawings containing a single part studio reference.
