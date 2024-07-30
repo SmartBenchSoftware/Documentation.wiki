@@ -7,29 +7,56 @@
 ***
 ### Assembly Export
 
-The Assembly Export Tool will create a zip file containing all selected component items. The resulting zip archive will be uploaded to the default workspace in this document. For each component, this tool is able to do the following exports:
+Exporting all parts, drawings, flat patterns, or sub assemblies from a given assembly can be a difficult and time consuming process, prone to errors.
+With the Renaissance Assembly Export Tool, this process is simplified into only a few clicks.
 
-1. Export the 3d geometry for assembly and part files (ex, STEP or PARASOLID types)
-2. Search the component document for drawings that reference the component and export the drawing
-3. Determine if the part is a sheet metal part, and export the flat pattern.
+Start by selecting file formats to export.
+Renaissance currently supports the following formats:
+* Parasolid
+* STEP
+* IGES
+* PDF
+* DXF
+If a file format you require is missing, please contact caden.armstrong@smartbenchsoftware.com to request additional formats.
+
+Next, select all of the assembly components to export.
+Clicking "Start Export" will begin the export process.
+If "Export via Email" is selected, you will receive an email download link when the process is complete, otherwise the resulting zip file will be uploaded to the default workspace of the current document.
 
 It is important to note that including sheet metal or drawings in the export will greatly impact the speed of the export. The best way to mitigate this issue is to have well organized documents. One part per document will reduce the time Renaissance spends looking for drawings.
+
+Drawings export works by searching component documents for drawing tabs that contain views that reference the current part.
+Renaissance matches both the part and the configuration of the part. If the assembly contains a configuration that is not represented in a drawing view, that drawing will not be exported.
+
+Sheet metal flat patterns are only exported for sheet metal parts that have an Onshape generated flat pattern.
+Flat patterns are exported from the TOP view.
 
 ***
 ### Links
 
-Assembly links will generate a CSV of all items in the BOM, including links to each one.
+Assembly links will generate a CSV of all items in the current assembly including links to each one.
+Links are formatted to include specific configurations of components.
 
-File is delivered via forced download.
+File is delivered via browser download by default.
+Selecting "Export Via Email" option will have the file emailed directly to the current user.
 
 ***
-### Share
+### Component Share
 
-The Assembly Share Tool will allow the user to share component documents for this assembly.
+When designing an Onshape assembly using the methodology of one part per document, sharing an assembly and its components can be a difficult process. Sharing an assembly won't share all of the component documents, requiring a user to either put all the parts into a folder to share, or have to share all individual parts.
+The Assembly Share Tool fixes this issue by allowing the user to share all component documents for a given assembly.
 
-Select at least one document from the list below, and provide at least one email to share with.
+Start by entering the recipients email address and clicking "Add".
+To remove an email from the list, click the garbage can icon left of the email.
 
+Next, select the share permissions.
 It is possible for the share action to fail if the combination of options is not supported, or if an invalid email is added.
+
+Components are grouped by the document they belong to. If multiple components exist in the same document they will all be shared at once.
+Select at least one document from the list and provide at least one email to share with.
+
+Finally, clicking "Share Documents" will begin the sharing process.
+Please note that with Onshape email notifications that sharing a large number of documents will result in a large number of notifications for the receiving user.
 
 ***
 # Part
