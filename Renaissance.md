@@ -64,6 +64,30 @@ If any 3D files (such as parts or part studios) are included, you must select at
 After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
 
 ***
+### Find and Replace
+Find and replace allows for easy renaming of various elements in an Onshape document.
+Start by selecting a scope: current tab or all tabs.
+When all tabs is selected, only part studio contents will be modified, but all tab names will be updated.
+
+Next, select which contexts to update. Find and replace current supports:
+* Part Names
+* Descriptions
+* Part Numbers
+* Feature Names
+* Tab Names
+
+Please note that Features with dynamic names (such as variables) are not supported.
+
+Next, enter your search term under **find** and the replacement term under **Replace**.
+The search term is case-sensitive. All occurrences of the term will be replaced.
+A preview is visible under the **Replace** button.
+
+Clicking **Replace** will begin the process. The user may close Renaissance while this is working.
+The process may take a few minutes depending on the number of parts, features, tabs, etc.
+
+***
+
+
 # Drawing
 ***
 ### Configured Drawings
