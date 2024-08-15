@@ -180,6 +180,15 @@ The process may take a few minutes depending on the number of parts, features, t
 
 ***
 
+### Remove Sketch Constraints
+
+This application looks through the current feature tree and finds Sketch type features containing missing sketch constraints.
+Missing sketch constraints are ones where a constraint has been added to the sketch, but the referenced entity is no longer valid. The constraint will appear red in the sketch editing UI, as well as shows the feature in red in the feature tree.
+
+Select the Sketch features to remove constraints on, and click "Remove missing constraints" button.
+The effected features will be edited to remove the constraints where the reference entity is missing.
+
+***
 
 # Drawing
 ***
