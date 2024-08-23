@@ -189,7 +189,24 @@ Select the Sketch features to remove constraints on, and click "Remove missing c
 The effected features will be edited to remove the constraints where the reference entity is missing.
 
 ***
+### Image Cube
 
+This application generates image of the 6 orthogonal directions of the current part studio.
+Selecting the Option to use Configuration Table allows generating images of many configurations at once.
+If the option is not selected, the current studio configuration is used.
+
+The configuration table will generate all possible combinations of the given configuration table options.
+Please note that a very large number of configurations is not supported, anything over 500 combinations will not generate.
+
+Supported image option are:
+* Show Edges
+* Include Wire Bodies
+* Include Surface Bodies
+* Show All Parts - if selected, all parts will be included, otherwise only currently visible parts will be exported.
+
+Images are 400x400 for each orientation, with the pixel size set such that the entire image is filled.
+
+***
 # Drawing
 ***
 ### Configured Drawings
