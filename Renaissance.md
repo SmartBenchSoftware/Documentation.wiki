@@ -65,6 +65,20 @@ Finally, clicking "Share Documents" will begin the sharing process.
 Please note that with Onshape email notifications that sharing a large number of documents will result in a large number of notifications for the receiving user.
 
 ***
+### Configured Properties
+
+This application will generate rows in the configured properties table.
+Start by selecting all of the configuration options to include in the generation of configuration rows.
+Each possible combination of options is included in the resulting table.
+
+When run, the application creates rows by setting the name of the part for that configuration.
+The name will be the current name + a sequential number.
+Any rows that already exist in the configured properties table will have the name property replaced.
+
+Once complete, you will receive an email notification.
+
+***
+
 # Part
 ***
 ### Bulk Config Export
@@ -205,6 +219,19 @@ Supported image option are:
 * Show All Parts - if selected, all parts will be included, otherwise only currently visible parts will be exported.
 
 Images are 400x400 for each orientation, with the pixel size set such that the entire image is filled.
+
+***
+### Configured Properties
+
+This application will generate rows in the configured properties table.
+Start by selecting all of the configuration options to include in the generation of configuration rows.
+Each possible combination of options is included in the resulting table.
+
+When run, the application creates rows by setting the name of the part for that configuration.
+The name will be the current name + a sequential number.
+Any rows that already exist in the configured properties table will have the name property replaced.
+
+Once complete, you will receive an email notification.
 
 ***
 # Drawing
