@@ -248,6 +248,20 @@ Any rows that already exist in the configured properties table will have the nam
 Once complete, you will receive an email notification.
 
 ***
+### Multiface DXF
+
+This app allows the user to select multiple faces in a part studio and export as a single DXF.
+This is useful in conjunction with the auto layout featurescript to allow exporting of nested shapes.
+
+Once the app is open, select any number of planar faces.
+Click Export to begin the process.
+
+The first face chosen will determine the viewport of the export.
+Selecting faces on multiple planes may result in errors or unexpected behavior.
+
+Renaissance will return the DXF file as a browser download.
+
+***
 # Drawing
 ***
 ### Configured Drawings
