@@ -216,6 +216,8 @@ Missing sketch constraints are ones where a constraint has been added to the ske
 Select the Sketch features to remove constraints on, and click "Remove missing constraints" button.
 The effected features will be edited to remove the constraints where the reference entity is missing.
 
+Remove All Constraints will remove all constraints from a sketch instead of just missing or bad constraints.
+
 ***
 ### Image Cube
 
