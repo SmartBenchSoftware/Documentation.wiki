@@ -173,18 +173,6 @@ Please note that this process may take a few minutes.
 Adding a very large number of items to a draft may cause performance issues in Onshape.
 
 ***
-### Release Export
-
-The Release Export tool allows for easy exporting of parts, assemblies, and drawings across multiple releases.
-
-Start by selecting at least one item from any revision.
-
-If any 3D files (such as parts or part studios) are included, you must select at least one File Type.
-
-After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
-If the "Export via email" option is selected, the zip file download link will be emailed to the current user.
-
-***
 ### Find and Replace
 Find and replace allows for easy renaming of various elements in an Onshape document.
 Start by selecting a scope: current tab or all tabs.
@@ -274,3 +262,33 @@ Start by creating a drawing containing view of a single configured part.
 Next, select a combination of configurations to generate. Renaissance will generate every combination of selected configuration options. For each configuration selected, a duplicate drawing tab will be created, and each reference in the drawing will be updated with the new configuration. Only the configuration references will be updated, the drawing views may need to be moved, and drawing metadata updated. The process is equivalent to doing a right-click "update configuration" on each view in the drawing.
 
 It is important to note that this will only work on drawings containing a single part studio reference.
+
+***
+# All Contexts
+***
+
+### Release Export
+
+The Release Export tool allows for easy exporting of parts, assemblies, and drawings across multiple releases.
+
+Start by selecting at least one item from any revision.
+
+If any 3D files (such as parts or part studios) are included, you must select at least one File Type.
+
+After the export is complete, the zip archive containing all selected files will be uploaded to the default workspace of this document.
+If the "Export via email" option is selected, the zip file download link will be emailed to the current user.
+
+***
+
+### Publication Updater
+
+This tool allows the user to quickly update items in a publication to either the latest version or latest revision (release).
+
+Launch the tool from any context in a normal document (Part Studio, Assembly, drawing). Copy the URL of your publication and click "Load Publication".
+The list of publication items will be shown. Select which items to update, and click either "Update to Latest Release" or "Update to Latest Version".
+
+The option for latest release will go through the source document and find the version that is released that was most recently created.
+
+Please note that this application does not actually update items. Items in a publication cannot be updated via the API. The application removes items and inserts them again with the correct URL. Links to specific items will no longer work and the user will be shown the "missing tab" message when the publication is loaded if the tab id is included in the URL. If a subset of tabs is updated, the order of the tabs will change.
+
+***
