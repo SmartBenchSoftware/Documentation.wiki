@@ -252,6 +252,13 @@ Selecting faces on multiple planes may result in errors or unexpected behavior.
 Renaissance will return the DXF file as a browser download.
 
 ***
+***
+### Lock Configuration
+
+This tool generates a new part studio with a derive feature set to reference the current part studio.
+The configuration of the derive feature will be set to either the current configuration or multiple part studios will be created with each referencing a different configuration from a range of configurations selected by the user.
+
+***
 # Drawing
 ***
 ### Configured Drawings
