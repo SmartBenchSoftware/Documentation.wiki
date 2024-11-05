@@ -37,6 +37,10 @@ Renaissance matches both the part and the configuration of the part. If the asse
 Sheet metal flat patterns are only exported for sheet metal parts that have an Onshape generated flat pattern.
 Flat patterns are exported from the TOP view.
 
+Only Released items - this option will skip/ignore any selected components that are not released. The exact version and configuration needs to be released.
+
+Ignore Standard Content - this option will skip/ignore any selected components that are Onshape Standard Content
+
 ***
 ### Links
 
