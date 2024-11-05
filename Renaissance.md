@@ -304,3 +304,17 @@ The option for latest release will go through the source document and find the v
 Please note that this application does not actually update items. Items in a publication cannot be updated via the API. The application removes items and inserts them again with the correct URL. Links to specific items will no longer work and the user will be shown the "missing tab" message when the publication is loaded if the tab id is included in the URL. If a subset of tabs is updated, the order of the tabs will change.
 
 ***
+### Link Tab
+
+This tool lets you embed links to documents that are associated to tabs in Onshape.
+Insert an embeddable link and click "Update" to view your page inside Renaissance.
+The link is associated to the specific tab ID. This means that it is shared across Renaissance users with access to the Onshape document.
+
+This tool supports creating an application tab for a full screen document that is not associated with any specific Part Studio, Assembly, or Drawing.
+Go to "New Tab" -> Applications -> Renaissance Link Tab.
+
+Supported links are limited by the source, not all links support iframes.
+For some specific platforms, the correct embed link will need to be found.
+Google docs are confirmed to work.
+
+***
