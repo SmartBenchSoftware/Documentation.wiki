@@ -41,6 +41,7 @@ Only Released items - this option will skip/ignore any selected components that 
 
 Ignore Standard Content - this option will skip/ignore any selected components that are Onshape Standard Content
 
+Columns in the components table are filtered by search terms that are "Starts with". Search terms can be combined with a "+".
 ***
 ### Links
 
