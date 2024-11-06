@@ -325,5 +325,6 @@ Contents of the editor are automatically saved every 10 seconds.
 The editor is limited to 1mb of contents. Images will easily exceed this limit, so please be careful inserting images.
 Updates to the contents are not automatically reloaded. This means that two people editing at the same time will over write each other's notes.
 Notes are stored on the Renaissance server in plain text. Do not store sensitive information in the notes tab.
+We cannot guarantee data integrity, do not use for business critical notes. All notes should be backed up to an external location.
 
 ***
