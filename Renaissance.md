@@ -278,7 +278,17 @@ It is important to note that this will only work on drawings containing a single
 ***
 # All Contexts
 ***
+### Configuration Clone
 
+The Configuration Clone tool will copy all of the configuration tables from one Part Studio or Assembly into the current tab.
+This tool only works on Part Studios and Assemblies - Drawings are not supported.
+
+Copy the full URL for the source tab containing at least one configuration parameter or table.
+Insert the URL into Renaissance in the destination document, and click "Clone Configuration".
+Renaissance will copy all of the tables and parameters into the current document.
+Please note that Features will not be configured with this operation.
+
+***
 ### Release Export
 
 The Release Export tool allows for easy exporting of parts, assemblies, and drawings across multiple releases.
