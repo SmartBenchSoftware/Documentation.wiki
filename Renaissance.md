@@ -260,3 +260,5 @@ Notes are stored on the Renaissance server in plain text. Do not store sensitive
 We cannot guarantee data integrity, do not use for business critical notes. All notes should be backed up to an external location by the user.
 
 ***
+
+By using Renaissance you agree to the [Terms of Service and Privacy Policy](https://www.smartbenchsoftware.com/privacy-and-tos)
