@@ -249,16 +249,29 @@ Supported links are limited by the source, not all links support iframes.
 For some specific platforms, the correct embed link will need to be found.
 Google docs are confirmed to work.
 
-If no link is provided, a basic text editor is provided.
-If text is written and a link is updated, the contents of the editor will be lost.
-Removing an existing link and saving a blank link will make the editor appear again.
-
-Contents of the editor are automatically saved every 10 seconds.
-The editor is limited to 1mb of contents. Images will easily exceed this limit, so please be careful inserting images.
-Updates to the contents are not automatically reloaded. This means that two people editing at the same time will over write each other's notes.
-Notes are stored on the Renaissance server in plain text. Do not store sensitive information in the notes tab.
-We cannot guarantee data integrity, do not use for business critical notes. All notes should be backed up to an external location by the user.
+The basic text editor functionality has been removed - please use the built in Onshape notes.
 
 ***
+### Standard Content Metadata
 
+This tool is used for bulk update of standard content part numbers and descriptions.
+
+First step is to select the standard content component to edit.
+Download both the CSV Template and Parameters list.
+The parameters list provides all of the possible values for each configuration parameter.
+The CSV Template is a sample of the format the CSV file needs to be for upload.
+
+* Note, that 10 examples are shown, they are not required.
+* The header and filename should not be modified. Your browser may modify the filename such as adding (1) to the end, be careful of this.
+* The order of the columns should not change
+* The delimiter needs to be a comma, be careful of regional file changes (European computers might save a CSV with ; )
+* An important point about filling out the data - excel can cause data corruption. Excel will see values such as "1/4-1/7" and convert this into a number or date.
+
+Step 2, upload the modified template file.
+This may take a few moments or a few minutes depending on the number of rows modified.
+
+* Currently only ANSI, DIN, and ISO standards are supported.
+* Not all possible configurations are supported by Onshape.
+
+***
 By using Renaissance you agree to the [Terms of Service and Privacy Policy](https://www.smartbenchsoftware.com/privacy-and-tos)
