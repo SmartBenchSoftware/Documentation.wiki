@@ -85,16 +85,7 @@ Once complete, you will receive an email notification.
 ***
 ### Assembly Mirror
 
-This application copies assembly instances and inserts them at a mirrored position.
-As the parts themselves cannot be physically mirrored, there is two different options for mirroring the placement.
-
-**Mirror Position** - This option takes the current position and mirrors it across the chosen plane. The rotation of the part is not affected.
-
-**Rotation around normal** - This option will rotate the the part around the chosen plane's origin and normal by 180 degree. This produces a mirrored position and adjusted direction. For some symmetrical parts, this may be equivalent to a mirror.
-
-Only top level parts and subassemblies can be chosen with this tool.
-Sub-assembly parts need to be mirrored within their source sub-assembly.
-If a sketch is chosen, it will be skipped.
+Assembly Mirror has been removed - Please use the native Onshape functionality
 
 ***
 
@@ -223,7 +214,20 @@ After the export is complete, the zip archive containing all selected files will
 If the "Export via email" option is selected, the zip file download link will be emailed to the current user.
 
 ***
+### Release Package Automation
 
+This tool is similar to the Release Export tool - except that all items from a release are exported automatically when a release is approved.
+
+Configure the settings for each export and enable the webhook to allow Renaissance to generate release exports.
+
+Emails will be sent to the user that configured the tool - with emails also being sent to any provided additional emails
+
+
+A few notes:
+- May not work with custom workflows where the release state is differently named
+- The trigger for the release export may take a few minutes
+
+***
 ### Publication Updater
 
 This tool allows the user to quickly update items in a publication to either the latest version or latest revision (release).
